@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SW - Enviar Dinero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styleSendMoney.css">
+</head>
+<body class="pagina-enviar">
+<header class="barra">
+    <!--requisito -> implementar formulario con validación basica, diseño atractivo-->
+    <nav class="navbar navbar-expand-md navbar-dark container py-3">
+        <a class="navbar-brand d-flex align-items-center" href="../index.html">
+            <img src="../assets/img/samurai.png" class="logo me-2" alt="Logo samurai wallet">
+            <span class="text-custom fs-4">Samurai Wallet</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuHeader">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="menuHeader">
+            <div class="d-flex gap-2 mt-3 mt-md-0">
+                <a class="btn btn-custom btn-md" href="./menu.html">Ir a Wallet</a>
+                <a class="btn btn-custom btn-md" href="./transaction.html">Ultimos movimientos</a>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container py-4">
+    <div class="row mb-4 g-3">
+        <div class="col-md-6">
+            <div class="card p-3 text-white saldo-card visa-border">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h6 class="text-secondary mb-0">Saldo Visa</h6>
+                        <h3 class="text-custom-extras mb-0">$<span id="visor-saldo-visa">...</span></h3>
+                    </div>
+                    <img src="../assets/img/icono_visa.png" width="50" alt="Visa">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card p-3 text-white saldo-card amex-border">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h6 class="text-secondary mb-0">Saldo Amex</h6>
+                        <h3 class="text-custom-extras">$<span id="visor-saldo-amex">...</span></h3>
+                    </div>
+                    <img src="../assets/img/american_express.png" width="50" alt="Amex">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-md-9">
+            <div class="transaction-box">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="text-custom-extras mb-0">Transferir 💸</h2>
+                    <button class="btn btn-sm text-custom-extrass" data-bs-toggle="modal"
+                        data-bs-target="#modalNuevoContacto">
+                        + Añadir Contacto
+                    </button>
+                </div>
+                <hr class="border-secondary">
+                <div class="mb-3">
+                    <input type="text" class="form-control" id="buscadorContacto"
+                        placeholder="🔍 Buscar contacto por nombre...">
+                </div>
+                <p class="text-white mb-2 small">Selecciona un destinatario de la lista:</p>
+                <div class="list-group mb-4" id="listaContactos">
+                    <div class="list-group-item bg-dark text-white border-secondary contacto-item p-3" data-id="maria">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="mb-0 nom-c text-custom-nombres">Maria Castillo</h5>
+                                <small class="text-custom-extras ban-c">Banco Estado</small>
+                            </div>
+                            <div class="text-end">
+                                <small class="d-block text-secondary mb-1 rut-c">18.123.456-7</small>
+                                <span class="saldo-amigo">Su saldo: $<span id="saldo-amigo-maria">0</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="list-group-item bg-dark text-white border-secondary contacto-item p-3" data-id="juan">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="mb-0 nom-c text-custom-nombres">Juan Pérez</h5>
+                                <small class="text-custom-extras ban-c">Banco Santander</small>
+                            </div>
+                            <div class="text-end">
+                                <small class="d-block text-secondary mb-1 rut-c">15.987.654-3</small>
+                                <span class="saldo-amigo">Su saldo: $<span id="saldo-amigo-juan">0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="seccionEnviar" class="card p-4 bg-black border-warning" style="display: none;">
+                    <h4 class="h5 text-custom-extras text-center mb-3">
+                        Transferir a: <span id="nombreSeleccionado" class="text-white"></span>
+                    </h4>
+
+                    <div class="mb-3">
+                        <label class="text-white ">Monto a enviar:</label>
+                        <input type="number" class="form-control bg-dark text-white border-secondary input-lg"
+                            id="montoTransferir" placeholder="0">
+                        <small class="text-secondary">Se descontará de tu tarjeta seleccionada en el Menú.</small>
+                    </div>
+
+                    <div id="calculoMatematico" class="alert alert-dark border-secondary small" style="display:none">
+                        <p class="mb-1 text-danger">Nuevo Saldo: <span id="math-tu-saldo"></span></p>
+                        <p class="mb-0 text-success">✅ Destinatario: <span id="math-dest-saldo"></span></p>
+                    </div>
+
+                    <button class="btn btn-warning w-100 py-2 fw-bold" id="btnEnviarDinero">Confirmar
+                        Transferencia</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<div class="modal fade" id="modalNuevoContacto" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Agendar Nuevo Contacto ⛩️</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="formNuevoContacto">
+                    <div class="mb-3">
+                        <label class="form-label">Nombre Completo</label>
+                        <input type="text" class="form-control" id="nombreNuevo" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">RUT</label>
+                        <input type="text" class="form-control" id="rutNuevo" placeholder="Ej: 12.345.678-9" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Banco</label>
+                        <input type="text" class="form-control" id="bancoNuevo" required>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="button" class="btn btn-warning fw-bold" id="btnGuardar">Guardar</button>
+            </div>
+        </div>
+    </div>
+</div>
+<footer class="text-center py-4 mt-5">
+    <p class="mb-0 small">© 2025 Samurai Wallet - Karina Castillo</p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/sendMoney.js"></script>
+</body>
+</html>

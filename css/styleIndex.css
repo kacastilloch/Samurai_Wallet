@@ -1,0 +1,151 @@
+body.pagina-inicio {
+  background-color: #000000;
+  color: rgb(196, 199, 55);
+}
+/*barra, botones, hamburguesa*/
+.pagina-inicio .barra {
+  background-color: rgb(196, 199, 55);
+}
+
+.pagina-inicio .navbar {
+  min-height: 90px;
+}
+
+.pagina-inicio .navbar-toggler {
+  background-color: #000;
+  border: none;
+}
+.pagina-inicio .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%238B0000' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.pagina-inicio .logo {
+  width: 40px;
+  height: auto;
+}
+
+.pagina-inicio .text-custom {
+  color: #8B0000;
+  font-family: "Cinzel decorative";
+  font-weight: bold;
+}
+
+main {
+  padding-top: 3rem;
+}
+/*primera seccion*/
+.seccionPrincipal {
+  min-height: calc(100vh - 90px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+}
+
+.contenidoPrincipal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.imagenWallet img {
+  width: 480px;
+  max-width: 90vw;
+  height: auto;
+}
+
+.textoPrincipal h1 {
+  font-size: 3rem;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 1.2rem;
+}
+
+.textoPrincipal span {
+  color: rgb(196, 199, 55);
+}
+
+.textoPrincipal p {
+  font-size: 1.1rem;
+  color: #b5b5b5;
+  max-width: 480px;
+}
+
+.textoAnimado {
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.textoAnimado.hide {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+/*segundda seccion*/
+.pagina-inicio .segunda {
+  background-color: #000000;
+  color: #A4161A;
+}
+
+.pagina-inicio .segunda li {
+  background-color: #000000;
+  color: rgb(196, 199, 55);
+  border: 2px solid #A4161A;
+}
+
+.pagina-inicio .btn-custom {
+  background-color: #000000;
+  color: rgb(196, 199, 55);
+  border: 2px solid rgb(196, 199, 55);
+}
+
+.pagina-inicio .btn-custom:hover {
+  color: #A4161A;
+}
+
+.pagina-inicio .btn-dark {
+  background-color: #000000;
+  color: rgb(196, 199, 55);
+  border: 2px solid rgb(196, 199, 55);
+}
+
+.pagina-inicio .btn-dark:hover {
+  color: #A4161A;
+}
+
+/*footer*/
+.pagina-inicio footer {
+  background-color: rgb(196, 199, 55);
+}
+
+.pagina-inicio footer a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.pagina-inicio .pearrafofo {
+  color: #A4161A;
+}
+
+/*media queris para estilo responsivo*/
+@media (max-width: 900px) {
+  .contenidoPrincipal {
+    flex-direction: column;
+    text-align: center;
+    gap: 2.5rem;
+  }
+
+  .imagenWallet img {
+    width: 340px;
+  }
+
+  .textoPrincipal h1 {
+    font-size: 2.2rem;
+  }
+
+  .textoPrincipal p {
+    font-size: 1rem;
+  }
+}

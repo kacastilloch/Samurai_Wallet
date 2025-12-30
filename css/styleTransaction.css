@@ -1,0 +1,140 @@
+body.pagina-movimientos {
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.pagina-movimientos .barra {
+  background-color: rgb(196, 199, 55);
+}
+
+.navbar-toggler {
+  border-color: #000000;
+  color: #000000;
+  background-color: #000;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%238B0000' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.text-custom {
+  color: #8B0000;
+  font-family: "Cinzel decorative";
+  font-weight: bold;
+}
+
+.btn-custom {
+  background-color: black;
+  color: rgb(196, 199, 55);
+  border: 2px solid black;
+}
+
+.btn-custom:hover {
+  background-color: black;
+  color: #8B0000;
+  border: 2px solid black;
+}
+
+main.container {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.transaction-box {
+  background-color: #000;
+  border: 2px solid #c4c737;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: 95%;
+  max-width: 800px;
+}
+
+.text-custom-extras {
+    color: rgb(196, 199, 55);
+}
+
+.table-responsive {
+  width: 100%;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.table-responsive::-webkit-scrollbar {
+  display: none;
+}
+
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-color: #fff;
+  border-color: #444;
+  margin-bottom: 0;
+}
+
+.table thead th {
+  color: #c4c737;
+  border-bottom: 2px solid #c4c737;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.monto-positivo {
+  color: #2ecc71 !important;
+  font-weight: bold;
+}
+
+.monto-negativo {
+  color: #e74c3c !important;
+  font-weight: bold;
+}
+
+#btnLimpiar {
+  background-color: #000;
+  color: rgb(196, 199, 55);
+  border: solid 2px rgb(196, 199, 55);
+}
+
+footer {
+  background-color: rgb(196, 199, 55);
+  padding: 1rem 0;
+  flex-shrink: 0;
+}
+
+.parrafofo {
+  color: #8B0000;
+}
+
+@media (max-width: 576px) {
+  .transaction-box {
+    padding: 1rem 0.5rem;
+  }
+
+  .table thead th {
+    font-size: 0.7rem;
+    padding: 8px 4px;
+  }
+
+  .table tbody td {
+    font-size: 0.75rem;
+    padding: 10px 4px !important;
+  }
+
+  .table td span {
+    font-size: 0.9rem;
+    margin-right: 4px !important;
+  }
+
+  .monto-positivo,
+  .monto-negativo {
+    white-space: nowrap;
+  }
+}

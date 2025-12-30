@@ -1,0 +1,190 @@
+body {
+    background-color: #000;
+}
+
+main {
+    flex: 1;
+}
+
+.barra {
+    background-color: rgb(196, 199, 55);
+
+}
+
+.pagina-enviar .navbar-brand img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.text-custom {
+    color: #8B0000;
+    font-family: "Cinzel decorative";
+    font-weight: bold;
+}
+
+.navbar-toggler {
+    border-color: #000000;
+    color: #000000;
+    background-color: #000;
+}
+
+.navbar-toggler:hover {
+    border-color: #000000;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%238B0000' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.btn-custom {
+    background-color: black;
+    color: rgb(196, 199, 55);
+    border: 2px solid black;
+}
+
+.btn-custom:hover {
+    background-color: black;
+    color: #8B0000;
+    border: 2px solid black;
+}
+
+.pagina-enviar .barra .btn-custom {
+    background-color: rgb(0, 0, 0);
+    color: rgb(196, 199, 55);
+    border: 1px solid black;
+    transition: 0.3s;
+}
+
+.pagina-enviar .barra .btn-custom:hover {
+    background-color: #000000;
+    color: #8B0000;
+    border-color: black;
+}
+
+.saldo-card {
+    background: linear-gradient(145deg, #0d0d0d, #1a1a1a);
+    border: 1px solid #333;
+    border-left: 5px solid;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.saldo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(196, 199, 55, 0.2);
+}
+
+.visa-border {
+    border-left-color: #c4c737;
+}
+
+.amex-border {
+    border-left-color: #8B0000;
+}
+
+.text-custom-extras {
+    color: rgb(196, 199, 55);
+}
+
+.transaction-box {
+    background: rgba(20, 20, 20, 0.95);
+    border: 1px solid #c4c737;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+}
+
+.text-custom-extrass {
+    color: rgb(196, 199, 55);
+    border: solid #000;
+    background-color: #000;
+}
+
+.text-custom-extrass:hover {
+    color: #8B0000;
+    border: solid #000;
+    background-color: #000;
+}
+
+input::placeholder {
+    color: #6c757d !important;
+}
+
+.contacto-item {
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    border-bottom: 1px solid #333;
+}
+
+.contacto-item:hover {
+    background-color: #2c2c2c !important;
+    padding-left: 1.5rem !important;
+}
+
+.contacto-item.activo {
+    border: 2px solid #c4c737 !important;
+    background-color: #1a1a1a !important;
+    transform: scale(1.02);
+    z-index: 10;
+    box-shadow: 0 0 15px rgba(196, 199, 55, 0.3);
+}
+
+.text-custom-nombres {
+    color: #c41313ec;
+}
+
+.saldo-amigo {
+    font-size: 0.85rem;
+    background-color: #bdad21;
+    color: black;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.btn-warning {
+    background-color: rgb(196, 199, 55);
+    border: 1px solid #000;
+    color: #000;
+    font-weight: bold;
+}
+
+.btn-warning:hover {
+    background-color: #8B0000;
+    color: #fff;
+    border-color: #c4c737;
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    color: #c4c737;
+    border: 2px solid #8B0000;
+    box-shadow: 0 0 20px rgba(139, 0, 0, 0.5);
+}
+
+.modal-header {
+    border-bottom: 1px solid #333;
+}
+
+.modal-body .form-control {
+    background-color: #000;
+    border: 1px solid #555;
+    color: #fff;
+}
+
+.modal-body .form-control:focus {
+    background-color: #111;
+    color: #fff;
+    border-color: #c4c737;
+    box-shadow: 0 0 8px rgba(196, 199, 55, 0.5);
+}
+
+.modal-footer {
+    border-top: 1px solid #333;
+}
+
+footer {
+    background-color: rgb(196, 199, 55);
+    margin-top: auto;
+    color: #8B0000;
+}

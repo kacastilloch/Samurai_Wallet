@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SW - Menú</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/styleMenu.css">
+</head>
+<body class="pagina-menu">
+    <!--barra de navegación responsiva-->
+    <header class="barra">
+        <nav class="navbar navbar-expand-md navbar-dark container py-3">
+            <a class="navbar-brand d-flex align-items-center" href="../index.html">
+                <img src="../assets/img/samurai.png" class="logo me-2" alt="Logo samurai wallet">
+                <span class="text-custom fs-4">Samurai Wallet</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuHeader">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuHeader">
+                <div class="d-flex gap-2 mt-3 mt-md-0">
+                    <a class="btn btn-custom btn-md" href="../index.html">Cerrar Sesión</a>
+                    <a class="btn btn-custom btn-md" href="./transaction.html">Ultimos movimientos</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container my-5">
+        <h4 id="saludoUsuario" class="text-center mb-3"></h4>
+
+        <div class="d-flex overflow-x-auto gap-3 py-3 cards-carousel">
+            <div class="card-visa visa-gradient flex-shrink-0" id="card-visa">
+                <div class="card-top">
+                    <img src="../assets/img/icono_visa.png" alt="Visa">
+                </div>
+                <h5>4276 9564 3412 7812</h5>
+                <div class="card-bottom">
+                    <div><small>Saldo:</small><br>CLP <span id="saldoVisa">0</span></div>
+                    <div><small>Válido</small><br>05/29</div>
+                </div>
+                <div class="cardholder mt-2">Karina C.</div>
+            </div>
+
+            <div class="card-visa american-gradient flex-shrink-0" id="card-american">
+                <div class="card-top">
+                    <img src="../assets/img/american_express.png" alt="Amex">
+                </div>
+                <h5>8576 696414 51970</h5>
+                <div class="card-bottom">
+                    <div><small>Saldo:</small><br>CLP <span id="saldoAmerican">0</span></div>
+                    <div><small>Válido</small><br>01/27</div>
+                </div>
+                <div class="cardholder mt-2">Karina C.</div>
+            </div>
+        </div>
+
+        <div class="saldoActual card text-center p-4 shadow resumen-card mt-4">
+            <h5 class="text-secondary">Saldo en cuenta seleccionada</h5>
+            <p class="fs-1" id="saldoTotal">CLP 0</p>
+
+            <div class="mt-3 d-flex justify-content-center gap-3 flex-wrap">
+                <a class="btn btn-depositar btn-lg" href="./deposit.html">Depositar</a>
+                <a class="btn btn-enviar btn-lg" href="./sendMoney.html">Enviar Dinero</a>
+            </div>
+        </div>
+    </main>
+    <footer class="text-center py-4">
+        <div class="container">
+            <a href="./contacto.html" class="me-3">Contacto</a>
+            <a href="https://www.instagram.com/karinxda" class="me-3">Instagram</a>
+            <a href="./menu.html">Ascender 🚀</a>
+            <p class="parrafofo mt-3 mb-0 small">© 2025 Samurai Wallet - Karina Castillo</p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/menu.js"></script>
+</body>
+</html>

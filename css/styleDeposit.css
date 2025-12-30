@@ -1,0 +1,116 @@
+body.pagina-deposito {
+    background-color: #000000;
+    color: #c9bcbc;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.barra {
+    background-color: rgb(196, 199, 55);
+}
+
+.text-custom {
+    color: #8B0000;
+    font-family: "Cinzel decorative";
+    font-weight: bold;
+}
+.pagina-deposito .navbar-toggler {
+    background-color: #000;
+    border: none;
+}
+
+.pagina-deposito .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%238B0000' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.btn-custom {
+    background-color: black;
+    color: rgb(196, 199, 55);
+    border: 2px solid black;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #000;
+    color: #8B0000;
+    transform: translateY(-2px);
+}
+
+main.container {
+    flex: 1;
+}
+
+.form-box {
+    background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
+    border: 2px solid rgb(196, 199, 55);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(196, 199, 55, 0.1);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-box h2 {
+    color: rgb(196, 199, 55);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 1.8rem;
+}
+
+.form-control {
+    background-color: #000 !important;
+    border: 1px solid #444 !important;
+    color: rgb(196, 199, 55) !important;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: rgb(196, 199, 55) !important;
+    box-shadow: 0 0 8px rgba(196, 199, 55, 0.4) !important;
+}
+
+.btn-dark {
+    background-color: rgb(196, 199, 55);
+    color: #000;
+    font-weight: bold;
+    border: none;
+    padding: 15px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-dark:hover {
+    background-color: #000000 !important;
+    color: #8B0000;
+    box-shadow: 0 5px 15px rgba(139, 0, 0, 0.4);
+}
+
+#mensajeExito {
+    display: none;
+    background: #2f9213;
+    color: black;
+    border: none;
+}
+
+footer {
+    background-color: rgb(196, 199, 55);
+    color: #000;
+}
+
+.parrafofo {
+    color: #8B0000;
+}
+
+@media (max-width: 576px) {
+    .form-box {
+        padding: 1.5rem;
+        margin-top: 20px;
+    }
+
+    .form-box h2 {
+        font-size: 1.4rem;
+    }
+}

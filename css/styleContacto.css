@@ -1,0 +1,60 @@
+.pagina-contacto {
+  background-color: rgb(0, 0, 0);
+  color: rgb(196, 199, 55);
+  min-height: 100vh;
+}
+
+.pagina-contacto .barra {
+  background-color: rgb(196, 199, 55);
+}
+
+.pagina-contacto .text-custom {
+    color: #8B0000;
+    font-family: "Cinzel decorative";
+    font-weight: bold;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%238B0000' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-toggler {
+  background-color: black;
+}
+
+.pagina-contacto .btn-custom {
+  background-color: rgb(0, 0, 0);
+  color: rgb(196, 199, 55);
+  border: 2px solid rgb(196, 199, 55);
+}
+
+.pagina-contacto .btn-custom:hover {
+  background-color: black;
+  color: #8B0000;
+}
+
+.pagina-contacto .btn-depositar {
+  background-color: rgb(196, 199, 55);
+  color: black;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+.pagina-contacto footer {
+  background-color: rgb(196, 199, 55);
+  color: black;
+}
+
+.pagina-contacto footer a {
+    color: black;
+    text-decoration: none;
+}
+
+.pagina-contacto .parrafofo {
+  color: #8B0000;
+}
+
+.card {
+  border-radius: 15px;
+  background-color: rgb(0,0,0);
+  color: rgb(196,199,55);
+}

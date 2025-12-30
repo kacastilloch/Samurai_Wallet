@@ -1,0 +1,154 @@
+.pagina-login .barra {
+    background-color: rgb(196, 199, 55);
+}
+
+.pagina-login .navbar {
+    min-height: 90px;
+}
+
+.pagina-login .navbar-toggler {
+    background-color: #000;
+    border: none;
+}
+
+.pagina-login .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%238B0000' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.pagina-login .logo {
+    width: 40px;
+    height: auto;
+}
+
+.pagina-login .text-custom {
+    color: #8B0000;
+    font-family: "Cinzel decorative";
+    font-weight: bold;
+}
+
+.btn-custom {
+    background-color: black;
+    color: rgb(196, 199, 55);
+    border: 2px solid black;
+}
+
+.btn-custom:hover {
+    background-color: black;
+    color: #8B0000;
+    border: 2px solid black;
+}
+
+.formulario-grid {
+    min-height: calc(100vh - 80px);
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 3rem;
+    padding: 2rem;
+    background-color: #000000;
+    align-items: center;
+}
+
+.separador {
+    width: 2px;
+    height: 50%;
+    background-color: rgb(196, 199, 55);
+    justify-self: center;
+    box-shadow: 0 0 12px rgba(196, 199, 55, 0.6);
+}
+
+.form-box {
+    background-color: #530303;
+    color: rgb(196, 199, 55);
+    max-width: 380px;
+    padding: 1.8rem;
+    margin: auto;
+    border: 2px solid rgb(196, 199, 55);
+    border-radius: 14px;
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+}
+
+.form-box form {
+    display: grid;
+    gap: 0.8rem;
+}
+
+.form-box input {
+    padding: 0.6rem;
+    background: #000;
+    border: 1px solid rgb(196, 199, 55);
+    color: #cecb24;
+    border-radius: 6px;
+}
+
+.form-box input:focus {
+    outline: none;
+    border-color: rgb(196, 199, 55);
+}
+
+.form-registro {
+    max-width: 360px;
+    padding: 1.5rem;
+}
+
+.form-registro input {
+    padding: 0.45rem;
+    font-size: 0.9rem;
+}
+
+.form-registro label {
+    font-size: 0.85rem;
+}
+
+.form-registro h2 {
+    font-size: 1.2rem;
+}
+
+.form-registro button {
+    padding: 0.55rem;
+    font-size: 0.9rem;
+}
+
+.form-box button {
+    margin-top: 1rem;
+    padding: 0.7rem;
+    background: #000;
+    color: rgb(196, 199, 55);
+    border: 2px solid rgb(196, 199, 55);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background: black;
+    color: #8B0000;
+    border-color: rgb(196, 199, 55);
+}
+
+footer {
+    background-color: rgb(196, 199, 55);
+    color: #000000;
+}
+
+footer a {
+    color: black;
+    text-decoration: none;
+}
+
+.parrafofo {
+    color: #8B0000;
+}
+
+@media (max-width: 768px) {
+    .formulario-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .separador {
+        display: none;
+    }
+}

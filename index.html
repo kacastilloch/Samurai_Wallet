@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Macondo+Swash+Caps&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/styleIndex.css">
+    <title>SW - Inicio</title>
+</head>
+<body class="pagina-inicio"><!--requisitos evaluación 2, utilizar etiquetas semanticas, bootstrap-->
+    <!--icono y samurai wallet-->
+    <header class="barra">
+        <nav class="navbar navbar-expand-md navbar-dark container py-3">
+            <a class="navbar-brand d-flex align-items-center" href="./index.html">
+                <img src="./assets/img/samurai.png" alt="Logo Samurai Wallet" class="logo">
+                <span class="text-custom fs-4 ms-2">Samurai Wallet</span>
+            </a>
+            <!--hamburguesa-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuHeader">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!--botones barra-->
+            <div class="collapse navbar-collapse justify-content-end" id="menuHeader">
+                <div class="d-flex gap-2 mt-3 mt-md-0">
+                    <a class="btn btn-custom btn-md" href="./pages/login.html">Iniciar Sesión</a>
+                    <a class="btn btn-custom btn-md" href="./pages/contacto.html">Contacto</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!--primera seccion, imagen del menu del wallet-->
+        <section class="seccionPrincipal">
+            <div class="contenidoPrincipal">
+                <div class="imagenWallet">
+                    <img src="./assets/img/imagen de sw.png" alt="Telefono Samurai Wallet">
+                </div>
+                <div class="textoPrincipal">
+                    <h1>
+                        Olvídate del banco.<br>
+                        <span>Domina tu dinero como un Samurai.</span>
+                    </h1>
+                    <p id="textoCambiante" class="textoAnimado"></p>
+                </div>
+            </div>
+        </section>
+        <!--segunda seccion-->
+        <section class="py-5 segunda">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 col-lg-8">
+
+                        <h2 class="text-center mb-4">¿Por qué elegir Samurai Wallet? ⛩️</h2>
+
+                        <ul class="list-group mb-4 segunda">
+                            <li class="list-group-item segunda">Interfaz fácil de usar</li>
+                            <li class="list-group-item segunda">Soporte 24/7</li>
+                            <li class="list-group-item segunda">Cifrado bancario 🔒</li>
+                            <li class="list-group-item segunda">Acceso desde cualquier dispositivo</li>
+                        </ul>
+
+                        <div class="text-center">
+                            <a class="btn btn-dark btn-md" href="./pages/login.html">
+                                ¡Inicia Sesión o Regístrate!
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!--footer-->
+    <footer class="text-white text-center py-4">
+        <div class="container">
+            <a href="./pages/contacto.html" class="me-3">Contacto</a>
+            <a href="https://www.instagram.com/karinxda?igsh=MW93MndwMGtqeG12Yw==" class="me-3">Instagram</a>
+            <a href="./index.html">Ascender 🚀</a>
+            <p class="pearrafofo mt-3 mb-0 small">
+                © 2025 Samurai Wallet - Karina Castillo
+            </p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>
